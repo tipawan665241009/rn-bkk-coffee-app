@@ -1,6 +1,4 @@
-# Welcome to your Expo app 👋
-
-## Coffee Shops app use Supabase as backend
+## Coffee Shops app 
 <p align="center">
 <kbd>
    <image width="350" alt_text="index" src="https://github.com/user-attachments/assets/c06373a9-4ef5-4ad6-8bbb-a35c5a166ac3"/>
